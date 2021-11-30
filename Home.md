@@ -1,5 +1,5 @@
 
-Monte a estrutura de Arquitetura de Informação de um E-commerce, escolha as categorias de produtos e crie um software utilizando o Angular, abaixo segue os critérios para a pontuação.
+# Monte a estrutura de Arquitetura de Informação de um E-commerce, escolha as categorias de produtos e crie um software utilizando o Angular, abaixo segue os critérios para a pontuação.
 
  
 
@@ -30,7 +30,7 @@ Critérios – 50 Produtos.
 
  
 
-Forma de entrega aceita:
+# Forma de entrega aceita:
 
 OBRIGATÓRIO o Link do código do projeto em algum reposítorio GIT (Github, GitLab, ...) + URL do Projeto no servidor de hospedagem Firebase Hosting e PDF contendo as imagens do projeto.
 
