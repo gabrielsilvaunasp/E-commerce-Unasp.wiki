@@ -3,7 +3,7 @@
 
  
 
-Código
+## Código
 
 Total: 1 ponto. 
 Critérios – Menu lateral na esquerda funcional.
@@ -32,8 +32,8 @@ Critérios – 50 Produtos.
 
 # Forma de entrega aceita:
 
-OBRIGATÓRIO o Link do código do projeto em algum reposítorio GIT (Github, GitLab, ...) + URL do Projeto no servidor de hospedagem Firebase Hosting e PDF contendo as imagens do projeto.
+**OBRIGATÓRIO o Link do código do projeto em algum reposítorio GIT (Github, GitLab, ...) + URL do Projeto no servidor de hospedagem Firebase Hosting e PDF contendo as imagens do projeto.**
 
 Coloque os links dentro do PDF, na primeira página e nos comentários do Canvas.
 
-ATENÇÃO caso qualquer critério não seja respeitado, você ficará sem nota para o Projeto, atente-se aos detalhes colocados aqui.
+**ATENÇÃO caso qualquer critério não seja respeitado, você ficará sem nota para o Projeto, atente-se aos detalhes colocados aqui.**
